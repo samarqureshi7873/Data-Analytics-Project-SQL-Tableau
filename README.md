@@ -1,4 +1,5 @@
 📝 Project Overview
+
 This project focuses on evaluating e-commerce sales performance and customer behavior. The goal of this analysis is to identify key sales trends, customer segmentation, and product performance using SQL for data extraction and cleaning, followed by Tableau for interactive data visualization.
 
 
